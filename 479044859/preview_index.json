@@ -1,7 +1,7 @@
 {
   "qq_number": "2407370820",
   "group_number": "479044859",
-  "updated_at": "2026-12-04T03:39:58+00:00",
+  "updated_at": "2026-12-04T03:42:48+00:00",
   "skins": [
     {
       "name": "妙妙の芝士就是力量",
@@ -86,6 +86,13 @@
       "thumb": "妙妙の猫兔_2.bdi_py_26_light_thumb.png",
       "full": "妙妙の猫兔_2.bdi_py_26_light_thumb.png",
       "file_id": "47be6b940372ee3b1490593791d656c1"
+    },
+    {
+      "name": "妙妙の猫&兔！？",
+      "file": "妙妙の猫兔.bdi",
+      "thumb": "妙妙の猫兔.bdi_py_26_light_thumb.png",
+      "full": "妙妙の猫兔.bdi_py_26_light_thumb.png",
+      "file_id": "4176b5b72dfce1842d1d101d31efc13e"
     }
   ]
 }
