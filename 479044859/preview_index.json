@@ -1,7 +1,7 @@
 {
   "qq_number": "2407370820",
   "group_number": "479044859",
-  "updated_at": "2026-12-04T03:43:39+00:00",
+  "updated_at": "2026-12-04T03:43:54+00:00",
   "skins": [
     {
       "name": "妙妙の芝士就是力量",
@@ -100,6 +100,13 @@
       "thumb": "妙妙のkiyo兔.bdi_py_26_light_thumb.png",
       "full": "妙妙のkiyo兔.bdi_py_26_light_thumb.png",
       "file_id": "9c8fbc9e60348cffb78e59f0c040d52f"
+    },
+    {
+      "name": "妙妙のkiyo兔",
+      "file": "妙妙のkiyo兔兔-无背景.bdi",
+      "thumb": "妙妙のkiyo兔兔-无背景.bdi_py_26_light_thumb.png",
+      "full": "妙妙のkiyo兔兔-无背景.bdi_py_26_light_thumb.png",
+      "file_id": "ae9d3070e40da2dedb997f906124440c"
     }
   ]
 }
